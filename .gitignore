@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+wheels/
+*.spec
+
+# Virtual environment
+venv/
+env/
+ENV/
+.venv/
+
+# Environment / secrets — NEVER COMMIT THESE
+.env
+.env.*
+!.env.example
+
+# ChromaDB vector store (large binary files, regenerate with ingest.py)
+chroma_db/
+
+# Document files (can be large PDFs)
+document/*.pdf
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/.cache/
+
+# IDE / OS
+.vscode/
+.idea/
+*.DS_Store
+Thumbs.db
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
